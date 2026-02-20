@@ -1,0 +1,20 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg: #0f172a;
+  --surface: #1e293b;
+  --border: #334155;
+  --text: #f1f5f9;
+  --muted: #94a3b8;
+  --accent: #3b82f6;
+  --good: #22c55e;
+  --warning: #eab308;
+  --bad: #ef4444;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+}
